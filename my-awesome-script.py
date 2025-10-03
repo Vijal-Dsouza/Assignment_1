@@ -1,2 +1,3 @@
 #!/bin/python
-print('Hajimemashite sekai!')
+#This is an awesome python script
+print('Hello world, We are one.')
